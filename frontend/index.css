@@ -1,6 +1,17 @@
 h1 {
     color:aqua;
 }
+.navbar{
+    border-style: solid;
+    border-width: 2px;
+    border-color:black;
+    text-align:center;
+    padding: 15px;
+    border-radius:20px;
+    
+    background-color: blanchedalmond;
+    text-decoration: dashed;
+}
 .card {
     border-style: solid;
     border-width: 2px;
@@ -27,4 +38,20 @@ h1 {
 }
 .card button:hover{
     background-color: burlywood;
+}
+.navbar a{
+    width:10%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 30px;
+    cursor: pointer;
+    text-decoration: none;
+    color: black;
+}
+.navbar a:hover{
+    background-color: aquamarine;
+}
+
+body{
+    margin: 0px;
 }
